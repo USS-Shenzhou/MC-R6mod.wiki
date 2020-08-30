@@ -9,7 +9,7 @@ before 2020/8/30:
 * added _IronBlock_ item&block, for map-making. HardnessAndResistance is 30&6.
 
 2020/8/30:
-* added _ImpactGrenade_ item&entity, the original ExplosionRadius of _ImpactGrenade_ is 1.3, when impacting a planks enhanced to 1.36 to get a bigger possibility of breaking planks;
+* added _ImpactGrenade_ item&entity, the original ExplosionRadius of _ImpactGrenade_ is 1.3, when impacting a planks enhanced to 1.36 to get a bigger possibility of breaking planks.
 
-* made separated BarricadeItem.java and added a CD of 50 ticks (2.5s) in survival mode;
+* made separated BarricadeItem.java and added a CD of 50 ticks (2.5s) in survival mode.
     
