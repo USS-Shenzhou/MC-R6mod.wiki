@@ -4,7 +4,7 @@ Start from 2020/8/30
 
 before 2020/8/30:
 
-* added _Barricade_ item&block, whose HardnessAndResistance is 0.3&0.5, CANNOT be placed to up/down (only N/S/W/E).Auto-varying states (bottom/top,window/door).
+* added _Barricade_ item&block, whose HardnessAndResistance is 0.3&0.5, CANNOT be placed to up/down (only N/S/W/E). Auto-varying states (bottom/top,window/door).
 
 * added _IronBlock_ item&block, for map-making. HardnessAndResistance is 30&6.
 
