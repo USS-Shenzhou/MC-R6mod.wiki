@@ -14,7 +14,7 @@ Before 2020/8/30:
 * Made separated BarricadeItem.java and added a CD of 50 ticks (2.5s) in survival mode.
     
 2020/8/31:
-* Added _Nitro Cell_ item&entity,the ExplosionRadius is 2.2, which is not enough for a ceiling kill, **needing advanced special judgement in the future**.
+* Added _Nitro Cell_ item&entity, the ExplosionRadius is 2.2, which is not enough for a ceiling kill, **needing advanced special judgement in the future**.
 
 * Added _Nitro Cell Exploder_, the NOKIA, max effective distance is 50m.
 
