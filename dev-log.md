@@ -16,7 +16,7 @@ Before 2020/8/30:
 2020/8/31:
 * Added _Nitro Cell_ item&entity, the ExplosionRadius is 2.2, which is not enough for a ceiling kill, **needing advanced special judgement in the future**.
 
-* Added _Nitro Cell Exploder_, the NOKIA, max effective distance is 50m.
+* Added _Nitro Cell Exploder_, the NOKIA (XD), max effective distance is 50m.
 
 2020/9/1:
 * _Nitro Cell Exploder_ model improved.
