@@ -1,6 +1,6 @@
 Start from 2020/8/30
 
-0.1.0-alpha.1+y0s0.1.15.2:
+0.1.0.dev1:
 
 Before 2020/8/30:
 
@@ -24,3 +24,11 @@ Before 2020/8/30:
 * _Nitro Cell_'s throwing speed reduced from 1.0 to 0.39. It should be heavy!
 
 * Fixed a _Barricade_ bug. now it will not replace the floor incorrectly. XD
+
+2020/9/2-2020/9/4:
+
+* _Impact Grenade_'s planks_breaking ExplosionRadius reduced from 1.36 to 1.32.
+
+* Added _Reinforcement_ item&block&tileentity, which can reinforce a 1x3 or 1x2 wall, depending on if it has been placed on/1m above the ground. Its HardnessAndResistance is (40.0,7.0), and needs 96 ticks to completely deploy. Only can reinforce the block whose Resistance is lower than Terracotta(4.2).
+
+* Added _Black Mirror_ item&block&entity! The FIRST equipment! After click your right mouse buttom, the left-part will be placed, then the whole progress(place the right-part -> push into the wall) will finish automatically. Only can deploy on the block whose Resistance is lower than Terracotta(4.2). Only can be placed if the right-part's position is clear(or a _Reinforcement_).
