@@ -32,3 +32,9 @@ Before 2020/8/30:
 * Added _Reinforcement_ item&block&tileentity, which can reinforce a 1x3 or 1x2 wall, depending on if it has been placed on/1m above the ground. Its HardnessAndResistance is (40.0,7.0), and needs 96 ticks to completely deploy. Only can reinforce the block whose Resistance is lower than Terracotta(4.2).
 
 * Added _Black Mirror_ item&block&entity! The FIRST equipment! After click your right mouse buttom, the left-part will be placed, then the whole progress(place the right-part -> push into the wall) will finish automatically. Only can deploy on the block whose Resistance is lower than Terracotta(4.2). Only can be placed if the right-part's position is clear(or a _Reinforcement_).
+
+2020/9/6:
+
+* 0.1.0.dev2 released! Check it on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rainbow6) !
+
+* Some bug fixed! Now you (probably) can run this mod on a server!
