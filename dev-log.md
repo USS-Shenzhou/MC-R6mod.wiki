@@ -38,3 +38,8 @@ Before 2020/8/30:
 * 0.1.0.dev2 released! Check it on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rainbow6) !
 
 * Some bug fixed! Now you (probably) can run this mod on a server!
+
+2020/9/9:
+* lots of bug fixed! XD
+
+* basic IFF system(server thread) finished!
